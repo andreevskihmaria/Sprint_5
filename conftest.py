@@ -14,11 +14,3 @@ def driver():
     yield driver
     driver.quit()
 
-
-@pytest.fixture #существующий пользователь для авторизации
-def user_for_auth():
-    return {
-        'email': 'gkjdfhgjdkfh@gai.com',
-        'password': 'grtrgrf'
-    }
-
